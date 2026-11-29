@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Menu items and prices live only in `src/lib/menu.ts`; pages render from it. Why: one place to change the menu.
+- Order maths, the WhatsApp message and the receiving number (`WHATSAPP_NUMBER`) live in `src/lib/order.ts`, covered by `src/test/order.test.ts`. Why: the order sent must match what the cart shows.
+- The cart is in-memory React context (`src/components/cart.tsx`); orders are sent as a WhatsApp link, nothing is stored. Why: the owner takes orders in WhatsApp.
+- Site copy is Brazilian Portuguese.
