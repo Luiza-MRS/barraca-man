@@ -4,7 +4,7 @@ import type { MenuItem } from "./menu";
  * Número que recebe os pedidos: só dígitos, com 55 + DDD (ex.: "5571999998888").
  * Vazio: o WhatsApp abre para o cliente escolher o contato.
  */
-export const WHATSAPP_NUMBER = "";
+export const WHATSAPP_NUMBER = "5571984021012";
 
 export const PAYMENT_METHODS = ["Pix", "Dinheiro", "Cartão"] as const;
 export type PaymentMethod = (typeof PAYMENT_METHODS)[number];
